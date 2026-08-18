@@ -6,4 +6,8 @@ public class Greeter {
     public String farewell(String name) {
         return "Bye bye, " + name;
     }
+
+     public String seeya(String name) {
+        return "see ya later alligator, " + name;
+    }
 }
